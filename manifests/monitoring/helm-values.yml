@@ -13,7 +13,10 @@ prometheus:
 
 grafana:
   enabled: true
-  adminPassword: "REMOVED-PASSWORD"
+  admin:
+    existingSecret: "grafana-admin"
+    userKey: admin-user
+    passwordKey: admin-password
   service:
     type: NodePort
     nodePort: 32000
