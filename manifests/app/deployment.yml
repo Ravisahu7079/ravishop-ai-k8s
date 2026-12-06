@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: ravishop-ai
-          image: <ACCOUNT_ID>.dkr.ecr.ap-south-1.amazonaws.com/ravishop-ai:latest
+          image: <ACCOUNT_ID>.dkr.ecr.ap-south-1.amazonaws.com/ravishop-ai:<IMAGE_TAG>
           ports:
             - containerPort: 5000
           env:
